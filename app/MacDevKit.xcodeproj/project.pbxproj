@@ -1,0 +1,330 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXFileReference section */
+		M1A2B3C4D5E6F001 /* MacDevKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacDevKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		M1A2B3C4D5E6F011 /* MacDevKitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDevKitApp.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F012 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F013 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F017 /* SnapshotModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotModels.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F018 /* CoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreService.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F01C /* SnapshotTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnapshotTabView.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F01D /* BrewTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrewTabView.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F01E /* AITabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AITabView.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F027 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F029 /* BrewModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BrewModels.swift; sourceTree = "<group>"; };
+		M1A2B3C4D5E6F02B /* AIModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AIModels.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		M1A2B3C4D5E6F002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXBuildFile section */
+		M1A2B3C4D5E6F020 /* MacDevKitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F011 /* MacDevKitApp.swift */; };
+		M1A2B3C4D5E6F021 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F012 /* ContentView.swift */; };
+		M1A2B3C4D5E6F022 /* SnapshotModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F017 /* SnapshotModels.swift */; };
+		M1A2B3C4D5E6F023 /* CoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F018 /* CoreService.swift */; };
+		M1A2B3C4D5E6F024 /* SnapshotTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F01C /* SnapshotTabView.swift */; };
+		M1A2B3C4D5E6F025 /* BrewTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F01D /* BrewTabView.swift */; };
+		M1A2B3C4D5E6F026 /* AITabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F01E /* AITabView.swift */; };
+		M1A2B3C4D5E6F028 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F027 /* Assets.xcassets */; };
+		M1A2B3C4D5E6F02A /* BrewModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F029 /* BrewModels.swift */; };
+		M1A2B3C4D5E6F02C /* AIModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = M1A2B3C4D5E6F02B /* AIModels.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXGroup section */
+		M1A2B3C4D5E6F000 /* MacDevKit */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F010 /* MacDevKit */,
+				M1A2B3C4D5E6F003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F001 /* MacDevKit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F010 /* MacDevKit */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F011 /* MacDevKitApp.swift */,
+				M1A2B3C4D5E6F012 /* ContentView.swift */,
+				M1A2B3C4D5E6F013 /* Info.plist */,
+				M1A2B3C4D5E6F027 /* Assets.xcassets */,
+				M1A2B3C4D5E6F014 /* Models */,
+				M1A2B3C4D5E6F015 /* Services */,
+				M1A2B3C4D5E6F016 /* Views */,
+			);
+			path = MacDevKit;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F014 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F017 /* SnapshotModels.swift */,
+				M1A2B3C4D5E6F029 /* BrewModels.swift */,
+				M1A2B3C4D5E6F02B /* AIModels.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F015 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F018 /* CoreService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F016 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F019 /* SnapshotTab */,
+				M1A2B3C4D5E6F01A /* BrewTab */,
+				M1A2B3C4D5E6F01B /* AITab */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F019 /* SnapshotTab */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F01C /* SnapshotTabView.swift */,
+			);
+			path = SnapshotTab;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F01A /* BrewTab */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F01D /* BrewTabView.swift */,
+			);
+			path = BrewTab;
+			sourceTree = "<group>";
+		};
+		M1A2B3C4D5E6F01B /* AITab */ = {
+			isa = PBXGroup;
+			children = (
+				M1A2B3C4D5E6F01E /* AITabView.swift */,
+			);
+			path = AITab;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		M1A2B3C4D5E6F004 /* MacDevKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = M1A2B3C4D5E6F005 /* Build configuration list for PBXNativeTarget "MacDevKit" */;
+			buildPhases = (
+				M1A2B3C4D5E6F02D /* Build macdevkit CLI */,
+				M1A2B3C4D5E6F006 /* Sources */,
+				M1A2B3C4D5E6F002 /* Frameworks */,
+				M1A2B3C4D5E6F007 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacDevKit;
+			productName = MacDevKit;
+			productReference = M1A2B3C4D5E6F001 /* MacDevKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		M1A2B3C4D5E6F008 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = M1A2B3C4D5E6F009 /* Build configuration list for PBXProject "MacDevKit" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = M1A2B3C4D5E6F000 /* MacDevKit */;
+			productRefGroup = M1A2B3C4D5E6F003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				M1A2B3C4D5E6F004 /* MacDevKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		M1A2B3C4D5E6F02D /* Build macdevkit CLI */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			name = "Build macdevkit CLI";
+			outputPaths = (
+				"$(BUILT_PRODUCTS_DIR)/$(CONTENTS_FOLDER_PATH)/Resources/macdevkit",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "export PATH=\"/opt/homebrew/bin:/usr/local/bin:/usr/local/go/bin:$PATH\"\ncd \"${PROJECT_DIR}/..\" && go build -o macdevkit ./cli && mkdir -p \"${BUILT_PRODUCTS_DIR}/${CONTENTS_FOLDER_PATH}/Resources\" && cp macdevkit \"${BUILT_PRODUCTS_DIR}/${CONTENTS_FOLDER_PATH}/Resources/\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		M1A2B3C4D5E6F007 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				M1A2B3C4D5E6F028 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		M1A2B3C4D5E6F006 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				M1A2B3C4D5E6F020 /* MacDevKitApp.swift */,
+				M1A2B3C4D5E6F021 /* ContentView.swift */,
+				M1A2B3C4D5E6F022 /* SnapshotModels.swift */,
+				M1A2B3C4D5E6F023 /* CoreService.swift */,
+				M1A2B3C4D5E6F024 /* SnapshotTabView.swift */,
+				M1A2B3C4D5E6F025 /* BrewTabView.swift */,
+				M1A2B3C4D5E6F026 /* AITabView.swift */,
+				M1A2B3C4D5E6F02A /* BrewModels.swift in Sources */,
+				M1A2B3C4D5E6F02C /* AIModels.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		M1A2B3C4D5E6F030 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		M1A2B3C4D5E6F031 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		M1A2B3C4D5E6F032 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MacDevKit/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.macdevkit.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		M1A2B3C4D5E6F033 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MacDevKit/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = "@executable_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.macdevkit.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		M1A2B3C4D5E6F009 /* Build configuration list for PBXProject "MacDevKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				M1A2B3C4D5E6F030 /* Debug */,
+				M1A2B3C4D5E6F031 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		M1A2B3C4D5E6F005 /* Build configuration list for PBXNativeTarget "MacDevKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				M1A2B3C4D5E6F032 /* Debug */,
+				M1A2B3C4D5E6F033 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = M1A2B3C4D5E6F008 /* Project object */;
+}

@@ -1,0 +1,44 @@
+# Binaries
+macdevkit
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build outputs
+/build/
+/dist/
+*.app
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+*.xcuserstate
+*.xcworkspace
+!default.xcworkspace
+xcuserdata/
+DerivedData/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env and secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Database (local state)
+*.db
+*.sqlite
+*.sqlite3
+
+# Go
+*.test
+*.out
+go.work
